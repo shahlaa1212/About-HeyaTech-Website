@@ -84,7 +84,7 @@ Thanks to these wonderful people who contributed to this project:
     </td>
     <td align="center">
       <a href="https://github.com/esraatalaa">
-        <img src="https://github.com/shahlaa1212/About-HeyTech/assets/74646502/a3888169-5e01-41cf-98f4-dcab0074e8e5" width="100px;" alt="Essra"/>
+        <img src="https://github.com/shahlaa1212/About-HeyTech/assets/74646502/418d047e-1d79-401f-9bbb-26439e3973e8" width="100px;" alt="Essra"/>
         <br />
         <sub><b>Essra talaa</b></sub>
       </a>
